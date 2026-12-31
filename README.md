@@ -4,7 +4,7 @@ Offline photo sorter for Windows. TidyFrame finds exact copies, similar pictures
 
 ![TidyFrame after an analysis: groups, results and PC load](images/gui-0.4.0.png)
 
-## In short
+## Key points
 
 - First shows what it would do, moves files only after your click
 - A local AI model recognises documents, screenshots, food, people, nature and more
