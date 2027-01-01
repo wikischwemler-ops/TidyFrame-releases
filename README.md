@@ -2,7 +2,7 @@
 
 Offline photo sorter for Windows. TidyFrame finds exact copies, similar pictures, broken files and unusable photos, groups the rest by what the pictures show and moves everything into tidy subfolders. It never deletes anything, and every run can be undone.
 
-![TidyFrame after an analysis: groups, results and PC load](images/gui-0.4.0.png)
+![TidyFrame after an analysis: groups, results and PC load](images/window-main.png)
 
 ## Key points
 

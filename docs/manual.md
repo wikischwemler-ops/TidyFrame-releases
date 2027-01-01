@@ -4,7 +4,7 @@ Full manual. Short version: [README.md](../README.md)
 
 **Offline photo sorter for Windows.** TidyFrame finds exact copies, similar pictures, broken files and technically unusable photos in a photo folder, groups the rest by what the pictures show (documents, screenshots, food, nature, ...) and moves everything into tidy subfolders. It never deletes anything, and every run can be undone.
 
-![TidyFrame after an analysis: groups found, results, PC load](../images/gui-0.4.0.png)
+![TidyFrame after an analysis: groups found, results, PC load](../images/window-main.png)
 
 *After “Analyze” (demo pictures): the groups TidyFrame found by itself, what would be moved, and the PC load. Nothing has been changed yet.*
 
@@ -45,7 +45,7 @@ More tools:
 - **Move all to root** pulls every photo and video out of all subfolders back into the chosen folder and removes the empty folders, to sort again from scratch (undo works).
 - **Check for updates** asks for a newer version only when you click it; **Install now** downloads it, checks its SHA-256 checksum, installs it and restarts TidyFrame.
 
-![A newer version was found: install it with one click](../images/update.png)
+![A newer version was found: install it with one click](../images/window-update.png)
 
 *“Check for updates” found a newer version: “Install now” or open the download page.*
 
